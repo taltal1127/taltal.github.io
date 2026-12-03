@@ -1,221 +1,390 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
-<script src="https://kit.fontawesome.com/01034d71d6.js" crossorigin="anonymous"></script>
-<meta charset="UTF-8">
-<title>たるたるのホームページ</title>
-<meta name="keywords" content="たるたるのホームページ 作り途中">
-<meta name="description" content="たるたるのホームページです。 たるたるの情報や活動、趣味などが書かれています。">
-<link href="./style.css" rel="stylesheet" media="all">
-<style>
-@charset "utf-8";
+    <script src="https://kit.fontawesome.com/01034d71d6.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <title>たるたるのホームページ</title>
+    <meta name="keywords" content="たるたるのホームページ 作り途中">
+    <meta name="description" content="たるたるのホームページです。 たるたるの情報や活動、趣味などが書かれています。">
+    <link href="./style.css" rel="stylesheet" media="all">
+    <style>
+        @charset "utf-8";
 
-/*ウィンドウ背景色の設定*/
-body{background: #fff;
-    font-size: 12px;
-    font-family:"メイリオ",sans-serif;}
+        /*ウィンドウ背景色の設定*/
+        body {
+            background: #fff;
+            font-size: 12px;
+            font-family: "メイリオ", sans-serif;
+        }
 
-/*リンク色の設定*/
-a{color: #0000ee;}
+        /*リンク色の設定*/
+        a {
+            color: #0000ee;
+        }
 
-a:active{color:#f00;}
+        a:active {
+            color: #f00;
+        }
 
-a:hover{color: #4400ee;}
+        a:hover {
+            color: #4400ee;
+        }
 
-a:visited{color: #551a8b;}
+        a:visited {
+            color: #551a8b;
+        }
 
-body{width:950px;
-	 margin:0px auto;
-	 background-color: #fff;
-	 border-left:  #000 2px solid;
-	 border-right: #000 2px solid;}
-	
-#title{color:#000;
-	   font-size:400%;
-        background-image: linear-gradient(60deg,#aad9d8,#fefaf3);
-	    text-align: center;
-		padding: 100px 0px;
-        border-radius:15px;}
+        body {
+            width: 950px;
+            margin: 0px auto;
+            background-color: #fff;
+            border-left: #000 2px solid;
+            border-right: #000 2px solid;
+        }
 
-nav{width:950px;
-    background-color:#fff;
-	font-size: 200%;
-    text-align:center;}
-    
+        #title {
+            color: #000;
+            font-size: 400%;
+            background-image: linear-gradient(60deg, #aad9d8, #fefaf3);
+            text-align: center;
+            padding: 100px 0px;
+            border-radius: 15px;
+        }
+
+        nav {
+            width: 950px;
+            background-color: #fff;
+            font-size: 200%;
+            text-align: center;
+        }
 
 
-.nav{width:218px;
-	 border:#000 2px solid;
-	 background-color:#eee;
-	 float:left;
-	 padding:49px 0px;
-    border-radius: 15px}
-.nav a{font-weight:700;}
 
-#nav1{margin:0px 20px 50px 0px;
-      background-color:#eae7f3;}
-#nav2{
-	margin:0px 20px 0px 0px;
-    background-color:#9abadb;}
-#nav3{margin:0px 20px 0px 0px;
-      background-color:#fef0d7;}
-#nav4{width:220px;}
+        .nav {
+            width: 218px;
+            border: #000 2px solid;
+            background-color: #eee;
+            float: left;
+            padding: 49px 0px;
+            border-radius: 15px
+        }
 
-.text{font-size:180%;
-	font-weight:700;}
+        .nav a {
+            font-weight: 700;
+        }
 
-.nyanko{font-size:100px;
-	  font-weight:700;}
+        #nav1 {
+            margin: 0px 20px 50px 0px;
+            background-color: #eae7f3;
+        }
 
-.underline{font-size: 150%;}
+        #nav2 {
+            margin: 0px 20px 0px 0px;
+            background-color: #9abadb;
+        }
 
-.ukasu{float:right;}
+        #nav3 {
+            margin: 0px 20px 0px 0px;
+            background-color: #fef0d7;
+        }
 
-.clear{clear:both;}
+        #nav4 {
+            width: 220px;
+        }
 
-#floatleft{float:left;}
+        .text {
+            font-size: 180%;
+            font-weight: 700;
+        }
 
-.display{display:flex;}
+        .nyanko {
+            font-size: 100px;
+            font-weight: 700;
+        }
 
-#space{margin:30px 0px;}
+        .underline {
+            font-size: 150%;
+        }
 
-.zurasu{margin:0px 120px 0px 0px;}
+        .ukasu {
+            float: right;
+        }
 
-#about,#information,#active,#hobby{margin:0px 0px 30px 0px;}
+        .clear {
+            clear: both;
+        }
 
-html{scroll-behavior:smooth;}
+        #floatleft {
+            float: left;
+        }
 
-#top{padding:20px 20px;
-    color:#fff;
-	background-color:#fff;
-    position:fixed;
-    right:10px;
-    bottom:0;
-    border-radius:10px;
-    border:solid #000 3px;}
-	
+        .display {
+            display: flex;
+        }
 
-#footer{
-	background-color: #888;
-	color:#fff;
-	padding:30px 50px;
-	font-size:150%;}
+        #space {
+            margin: 30px 0px;
+        }
 
-.font6{font-weight:700;}
+        .zurasu {
+            margin: 0px 120px 0px 0px;
+        }
 
-td{font-size:180%;
-   font-weight:700;
-   padding:5px 8px 5px 8px;}
+        #about,
+        #information,
+        #active,
+        #hobby {
+            margin: 0px 0px 30px 0px;
+        }
 
-   td,table,tr{border:#555 1px solid;}
+        html {
+            scroll-behavior: smooth;
+        }
 
-table{border-spacing:0;
-      border-collapse:separate;
-      margin:50px 50px;
-      border-radius:12px;}
+        #top {
+            padding: 20px 20px;
+            color: #fff;
+            background-color: #fff;
+            position: fixed;
+            right: 10px;
+            bottom: 0;
+            border-radius: 10px;
+            border: solid #000 3px;
+        }
 
-#pandora{margin:0px 50px 40px 0px;}
 
-#kadomaru{border-radius:10px;}
+        #footer {
+            background-color: #888;
+            color: #fff;
+            padding: 30px 50px;
+            font-size: 150%;
+        }
 
-.kuhaku{padding:0px 0px 0px 20px}
+        .font6 {
+            font-weight: 700;
+        }
 
-.line{padding:20px 0px 20px 20px;
-    border-top: #c7b885 2px dotted;
-	border-bottom:#c7b885 2px dotted;}
+        td {
+            font-size: 180%;
+            font-weight: 700;
+            padding: 5px 8px 5px 8px;
+        }
 
-tr:first-child td:first-child{border-radius:10px 0px 0px 0px;}
-tr:first-child td:last-child{border-radius:0px 10px 0px 0px;}
-tr:last-child td:last-child{border-radius:0px 0px 10px 0px;}
-tr:last-child td:first-child{border-radius:0px 0px 0px 10px;}
-</style>
+        td,
+        table,
+        tr {
+            border: #555 1px solid;
+        }
+
+        table {
+            border-spacing: 0;
+            border-collapse: separate;
+            margin: 50px 50px;
+            border-radius: 12px;
+        }
+
+        #pandora {
+            margin: 0px 50px 40px 0px;
+        }
+
+        #kadomaru {
+            border-radius: 10px;
+        }
+
+        .kuhaku {
+            padding: 0px 0px 0px 20px
+        }
+
+        .line {
+            padding: 20px 0px 20px 20px;
+            border-top: #c7b885 2px dotted;
+            border-bottom: #c7b885 2px dotted;
+        }
+
+        tr:first-child td:first-child {
+            border-radius: 10px 0px 0px 0px;
+        }
+
+        tr:first-child td:last-child {
+            border-radius: 0px 10px 0px 0px;
+        }
+
+        tr:last-child td:last-child {
+            border-radius: 0px 0px 10px 0px;
+        }
+
+        tr:last-child td:first-child {
+            border-radius: 0px 0px 0px 10px;
+        }
+    </style>
 </head>
 
 <body>
-<h2 id="top" class="text"><a href="#title">TOP</a></h2>
-<div> 
-<section id ="title"><h1>たるたるのホームページ</h1></section>
+    <h2 id="top" class="text"><a href="#title">TOP</a></h2>
+    <div>
+        <section id="title">
+            <h1>たるたるのホームページ</h1>
+        </section>
 
-<nav>
-<div id ="nav1" class ="nav"><a href="#about" class="font6">何のサイト?<br><i class="fa-regular fa-circle-question text"></i></a></div>
-<div id ="nav2" class ="nav"><a href="#information" class="font6">たるたるの情報<br><i class="fa-solid fa-circle-info text"></i></a></div>
-<div id ="nav3" class ="nav"><a href="#active" class="font6">たるたるの活動<br><i class="fa-solid fa-person-walking text"></i></a></div>
-<div id ="nav4" class ="nav"><a href="#hobby" class="font6">たるたるの趣味<br><i class="fa-solid fa-gamepad text"></i></a></div>
-</nav>
+        <nav>
+            <div id="nav1" class="nav"><a href="#about" class="font6">何のサイト?<br><i
+                        class="fa-regular fa-circle-question text"></i></a></div>
+            <div id="nav2" class="nav"><a href="#information" class="font6">たるたるの情報<br><i
+                        class="fa-solid fa-circle-info text"></i></a></div>
+            <div id="nav3" class="nav"><a href="#active" class="font6">たるたるの活動<br><i
+                        class="fa-solid fa-person-walking text"></i></a></div>
+            <div id="nav4" class="nav"><a href="#hobby" class="font6">たるたるの趣味<br><i
+                        class="fa-solid fa-gamepad text"></i></a></div>
+        </nav>
 
-<section id="about" class="clear">
-<h2 class="line">□<span class = "underline">何のサイト?</span></h2>
-<p class="text kuhaku">このサイトは塾で作成した、<br>たるたるのホームページです。<br>たるたるの情報や活動、趣味などが書かれています。</p>
-</section>
+        <section id="about" class="clear">
+            <h2 class="line">□<span class="underline">何のサイト?</span></h2>
+            <p class="text kuhaku">このサイトは塾で作成した、<br>たるたるのホームページです。<br>たるたるの情報や活動、趣味などが書かれています。</p>
+        </section>
 
-<section id="information">
-<h2 class="line kuhaku">□<span class = "underline"> たるたるの情報</span></h2>
-<div id="floatleft">
-<table>
-<tr>    
-<td>性別</td>
-<td>男性</td>
-</tr>
-<tr>
-<td>職業</td>
-<td>学生</td>
-</tr>
-<tr>
-<td>年</td>
-<td>13歳</td>
-</tr>
-<tr>
-<td>住所</td>
-<td>千葉県</td>
-</tr>
-<tr>
-<td>好きなこと</td>
-<td id="migishita">サッカー
-    ゲーム
-    プログラミング
-</td>
-</tr>
-</table>
-</div>
-<img src="pandra.WEBP" width="300" height="300" alt="パンドラ" class = "ukasu" id="pandora">
+        <section id="information">
+            <h2 class="line kuhaku">□<span class="underline"> たるたるの情報</span></h2>
+            <div id="floatleft">
+                <table>
+                    <tr>
+                        <td>性別</td>
+                        <td>男性</td>
+                    </tr>
+                    <tr>
+                        <td>職業</td>
+                        <td>学生</td>
+                    </tr>
+                    <tr>
+                        <td>年</td>
+                        <td>13歳</td>
+                    </tr>
+                    <tr>
+                        <td>住所</td>
+                        <td>千葉県</td>
+                    </tr>
+                    <tr>
+                        <td>好きなこと</td>
+                        <td id="migishita">サッカー
+                            ゲーム
+                            プログラミング
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="d1"></div>
+            <a onclick="a(Hello!!);"><img src="pandra.WEBP" width="300" height="300" alt="パンドラ" class="ukasu"
+                    id="pandora"></a>
+            <input type="text" id="nameInput" placeholder="名前を入力">
+            <button onclick="aisatu();" type="button" id="greetBtn">あいさつ</button>
 
-</section>
+            <div class="calculator">
+                <!-- 計算結果や入力式を表示するテキストボックス -->
+                <input type="text" id="display" readonly placeholder="0">
 
-<section id = "active">
-<h2 class="clear line">□<span class = "underline">たるたるの活動</span></h2>
-<p class="text kuhaku">主にscratch,youtube,githubで活動しています。
-    <br>youtubeではゲーム(主にブロスタ、にゃんこ大戦争)の動画の投稿
-    <br>scratchでは色々なゲームの投稿 githubではpython,HTML,CSSの学習をしています。</p>
-<div class="display"><img src="youtube.svg" width="140" height="100" alt="github"><p class="text">・youtube　　<a href="https://www.youtube.com/@%E3%81%9F%E3%82%8B%E3%81%9F%E3%82%8B-n9u">youtubeのリンク</a></p></div>
-<div class="display"><img src="square-github-brands-solid-full.svg" width="140" height="100" alt="github"><p class="text">・github　　　<a href="https://github.com/taltal1127">githubのリンク</a></p></div>
-<div class="display"><img src="scratchrogo.svg" width="140" height="100" alt="scratch"><p class="text">・scratch　　<a href="https://scratch.mit.edu/users/takrrenn/">スクラッチのリンク</a></p></div>
-</div>
-</section>
+                <!-- ボタン群 -->
+                <div class="buttons">
+                    <!-- 1行目 -->
+                    <button onclick="Init()" type="button" id="btn-clear" data-action="clear">C</button>
 
-<section id = "hobby">
-<h2 class="line">□<span class = "underline">たるたるの趣味</span></h2>
-<dl>
-<a href="https://apps.apple.com/jp/app/%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E5%A4%A7%E6%88%A6%E4%BA%89/id547145938"><img src="nyanko rogo.png" width="120" height="120" alt="battlecats" class="ukasu zurasu" ></a>
-<dt class="text kuhaku">ゲーム</dt>
-<dd class = "text">・にゃんこ大戦争</dd>
-<dd class="text">　　2025年3月9日からプレイ
-    <br>　ユーザーランク12000
-    現在 真レジェンドストーリー最終章・
-    <br>　宇宙編3章ゾンビ<br></dd></dl>
+                    <!-- 2行目 -->
+                    <button onclick="add(7,false)" type="button" class="btn-number" data-value="7">7</button>
+                    <button onclick="add(8,false)" type="button" class="btn-number" data-value="8">8</button>
+                    <button onclick="add(9,false)" type="button" class="btn-number" data-value="9">9</button>
 
-<dl id="space">
-<a href="https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%82%B9%E3%82%BF/id1229016807"><img src="brawl stars.png" width="120" height="120" alt="brawlstars" class="ukasu zurasu" id="kadomaru" ></a>
-<dd class = "text">・ブロスタ</dd>
-<dd class="text">　　2025年 6月17日からプレイ
-    <br>　・総トロフィー数34000
-    <br>　・1000トロフィー 20体
-    <br>　・2000トロフィー 3体
-    <br>　・ガチバトルランク最高 エリートⅢ
-    <br>　・フレンドコード DelectableMarlin2
-</dd>
-</dl>
-</section>
-<footer id="footer">&copy; 2026 たるたるのホームページ.　　　　　　　TALTAL's HOMEPAGE</footer>
+                    <!-- 3行目 -->
+                    <button onclick="add(4,false)" type="button" class="btn-number" data-value="4">4</button>
+                    <button onclick="add(5,false)" type="button" class="btn-number" data-value="5">5</button>
+                    <button onclick="add(6,false)" type="button" class="btn-number" data-value="6">6</button>
+                    <button onclick="add('-',true)" type="button" class="btn-operator" data-value="-">-</button>
+
+                    <!-- 4行目 -->
+                    <button onclick="add(1,false)" type="button" class="btn-number" data-value="1">1</button>
+                    <button onclick="add(2,false)" type="button" class="btn-number" data-value="2">2</button>
+                    <button onclick="add(3,false)" type="button" class="btn-number" data-value="3">3</button>
+                    <button onclick="add('+',true)" type="button" class="btn-operator" data-value="+">+</button>
+
+                    <!-- 5行目 -->
+                    <button onclick="add(0,false)" type="button" id="btn-zero" class="btn-number"
+                        data-value="0">0</button>
+                    <button onclick="keisan()" type="button" id="btn-equal" data-action="calculate">=</button>
+                </div>
+            </div>
+
+            <script>
+                let zyunban, suru, sareru, plusminus, Answer
+                function a(A) {
+                    alert(A);
+                }
+                function aisatu() {
+                    const nameInput = document.getElementById('nameInput');
+                    alert(nameInput.value + 'さん、こんにちは');
+                }
+                function Init() { zyunban = 0; sareru = undefined; suru = undefined; plusminus = undefined; }
+                function add(number, kigou) {
+                    const di = document.getElementById('display');
+                    if (kigou == true) { zyunban = 1; plusminus = number }
+                    else { if (zyunban == 0) { sareru = String(sareru) + String(number) } else { suru = String(suru) + String(number) } }
+                    if (zyunban == 0 || kigou == false) { di.value = String(di.value) + String(number) }
+                    function keisan() {
+                        if (pulusminus == "+") { Answer = Number(suru) + Number(sareru) } else { Answer = Number(suru) - Number(sareru) } alert(Answer);
+                        Init()
+
+
+                        setInterval(function () { document.getElementById("d1").innerHTML = new Date().toLocaleString(); }, 1000)
+            </script>
+        </section>
+
+        <section id="active">
+            <h2 class="clear line">□<span class="underline">たるたるの活動</span></h2>
+            <p class="text kuhaku">主にscratch,youtube,githubで活動しています。
+                <br>youtubeではゲーム(主にブロスタ、にゃんこ大戦争)の動画の投稿
+                <br>scratchでは色々なゲームの投稿 githubではpython,HTML,CSSの学習をしています。
+            </p>
+            <div class="display"><img src="youtube.svg" width="140" height="100" alt="github">
+                <p class="text">・youtube　　<a
+                        href="https://www.youtube.com/@%E3%81%9F%E3%82%8B%E3%81%9F%E3%82%8B-n9u">youtubeのリンク</a></p>
+            </div>
+            <div class="display"><img src="square-github-brands-solid-full.svg" width="140" height="100" alt="github">
+                <p class="text">・github　　　<a href="https://github.com/taltal1127">githubのリンク</a></p>
+            </div>
+            <div class="display"><img src="scratchrogo.svg" width="140" height="100" alt="scratch">
+                <p class="text">・scratch　　<a href="https://scratch.mit.edu/users/takrrenn/">スクラッチのリンク</a></p>
+            </div>
+    </div>
+    </section>
+
+    <section id="hobby">
+        <h2 class="line">□<span class="underline">たるたるの趣味</span></h2>
+        <dl>
+            <a
+                href="https://apps.apple.com/jp/app/%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E5%A4%A7%E6%88%A6%E4%BA%89/id547145938"><img
+                    src="nyanko rogo.png" width="120" height="120" alt="battlecats" class="ukasu zurasu"></a>
+            <dt class="text kuhaku">ゲーム</dt>
+            <dd class="text">・にゃんこ大戦争</dd>
+            <dd class="text">　　2025年3月9日からプレイ
+                <br>　ユーザーランク12000
+                現在 真レジェンドストーリー最終章・
+                <br>　宇宙編3章ゾンビ<br>
+            </dd>
+        </dl>
+
+        <dl id="space">
+            <a href="https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%82%B9%E3%82%BF/id1229016807"><img
+                    src="brawl stars.png" width="120" height="120" alt="brawlstars" class="ukasu zurasu"
+                    id="kadomaru"></a>
+            <dd class="text">・ブロスタ</dd>
+            <dd class="text">　　2025年 6月17日からプレイ
+                <br>　・総トロフィー数34000
+                <br>　・1000トロフィー 20体
+                <br>　・2000トロフィー 3体
+                <br>　・ガチバトルランク最高 エリートⅢ
+                <br>　・フレンドコード DelectableMarlin2
+            </dd>
+        </dl>
+    </section>
+    <footer id="footer">&copy; 2026 たるたるのホームページ.　　　　　　　TALTAL's HOMEPAGE</footer>
 
 </body>
+
 </html>
