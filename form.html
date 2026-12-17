@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>会員登録フォーム</title>
+</head>
+<body>
+
+  <h1>会員登録</h1>
+
+  <form action="#" method="post">
+    <p>
+      <label for="name">名前：</label><br>
+      <input type="text" id="name" name="name" required>
+    </p>
+
+    <p>
+      <label for="email">メールアドレス：</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+    <p>
+      <label for="password">パスワード：</label><br>
+      <input type="password" id="password" name="password" minlength="8" required>
+    </p>
+
+    <p>
+      <label for="birthday">生年月日：</label><br>
+      <input type="date" id="birthday" name="birthday" required>
+    </p>
+
+    <p>
+      性別：<br>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">男性</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">女性</label>
+
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">その他</label>
+    </p>
+
+    <p>
+      <button type="submit">登録する</button>
+    </p>
+  </form>
+<script>
+function check(text){
+    console.log(text);
+}
+const address = document.getElementById("email")
+address.addEventListener('change',function(){
+    check(address.value)
+},false)
+
+</script>
+</body>
+</html>

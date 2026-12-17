@@ -290,20 +290,48 @@
                     const nameInput = document.getElementById('nameInput');
                     alert(nameInput.value + 'さん、こんにちは');
                 }
-                function Init() { zyunban = 0; sareru = 0; suru = 0; plusminus = undefined; display.value =  "";}
+                function Init() {
+                    zyunban = 0;
+                    sareru = 0;
+                    suru = 0;
+                    plusminus = undefined;
+                    display.value =  "";
+                }
                 function add(number, kigou) {
                     const di = document.getElementById('display');
-                    if (kigou == true) { zyunban += 1; plusminus = number; if(zyunban == 1){di.value = String(di.value) + String(number)}}
-                    else { if (zyunban == 0) { sareru = String(sareru) + String(number) } else { suru = String(suru) + String(number) } }
-                    if (zyunban == 0 || kigou == false) {di.value = String(di.value) + String(number) }console.log(suru+"aaaaa"+sareru);}
+                    if (kigou == true) {
+                        zyunban += 1;
+                        plusminus = number;
+                        if(zyunban == 1){
+                            di.value = String(di.value) + String(number)
+                        }
+                    }
+                    else {
+                        if (zyunban == 0){
+                            sareru = String(sareru) + String(number)
+                        }
+                        else{
+                            suru = String(suru) + String(number) 
+                        } 
+                    }
+                    if (zyunban == 0 || kigou == false) {
+                        di.value = String(di.value) + String(number) 
+                    }
+                    console.log(suru+"aaaaa"+sareru);
+                }
                     function keisan() {
-                        if (plusminus == "+") { Answer = Number(sareru) + Number(suru) } 
-                        else { Answer = Number(sareru) - Number(suru) } 
-                        alert(Answer); Init();}
-                        Init()
-
-
-                        setInterval(function () { document.getElementById("d1").innerHTML = new Date().toLocaleString(); }, 1000)
+                        if (plusminus == "+") {
+                                Answer = Number(sareru) + Number(suru) 
+                        } 
+                        else {
+                                Answer = Number(sareru) - Number(suru) 
+                        } 
+                        alert(Answer); Init();
+                    }
+            Init()
+            setInterval(function () {
+                document.getElementById("d1").innerHTML = new Date().toLocaleString(); 
+            },1000)
             </script>
         </section>
 
@@ -382,6 +410,7 @@
                         <td><button onclick="add(0,false)" type="button" id="btn-zero" class="btn-number"
                         data-value="0">0</button></td>
                     <td><button onclick="keisan()" type="button" id="btn-equal" data-action="calculate">=</button></td></tr>
+                    <a href="form.html">会員登録</a>
                 </div>
             </div>
 </body>
